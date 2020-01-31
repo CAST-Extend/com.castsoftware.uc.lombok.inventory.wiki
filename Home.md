@@ -76,23 +76,23 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 The presence of below statictics is a sign the execution performed well.     
 
-Running plugin com.castsoftware.uc.lombok.inventory...    
-LOMBOK-001 - Enter end_application    
-########## Lombok Inventory Report ################    
-count 	 decorated object type 	 annotation full name 	 link type     
-13	Java Class	lombok.Data	                 Rely on ()    
-12	Java Class	lombok.AllArgsConstructor	 Rely on ()     
-9	Java Class	lombok.NoArgsConstructor	 Rely on ()     
-5	Java Class	lombok.extern.slf4j.Slf4j	 Rely on ()     
-5	Java Class	lombok.Builder	                 Rely on ()     
-3	Java Class	lombok.Getter	                 Rely on ()     
-3	Java Class	lombok.Setter	                 Rely on ()    
-1	Java Field	lombok.Getter	                 Rely on ()    
-1	Java Field	lombok.Setter	                 Rely on ()    
-1	Java Class	lombok.EqualsAndHashCode	 Rely on ()    
-########## End of Lombok Inventory Report ################    
-LOMBOK-002 - End end_application    
-Done running plugin com.castsoftware.uc.lombok.inventory.    
+`Running plugin com.castsoftware.uc.lombok.inventory...    `
+`LOMBOK-001 - Enter end_application    `
+`########## Lombok Inventory Report ################    `
+`count 	 decorated object type 	 annotation full name 	 link type     `
+`13	Java Class	lombok.Data	                 Rely on ()    `
+`12	Java Class	lombok.AllArgsConstructor	 Rely on ()     `
+`9	Java Class	lombok.NoArgsConstructor	 Rely on ()     `
+`5	Java Class	lombok.extern.slf4j.Slf4j	 Rely on ()     `
+`5	Java Class	lombok.Builder	                 Rely on ()     `
+`3	Java Class	lombok.Getter	                 Rely on ()     `
+`3	Java Class	lombok.Setter	                 Rely on ()    `
+`1	Java Field	lombok.Getter	                 Rely on ()    `
+`1	Java Field	lombok.Setter	                 Rely on ()    `
+`1	Java Class	lombok.EqualsAndHashCode	 Rely on ()    `
+`########## End of Lombok Inventory Report ################    `
+`LOMBOK-002 - End end_application    `
+`Done running plugin com.castsoftware.uc.lombok.inventory.    `
 
 
 <a name="expect"></a>
