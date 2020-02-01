@@ -119,7 +119,7 @@ none
 # Limitations and potential enhancements
 
 - provide Excel report instead of text report  
-- provide ratio : How many % of classes are "Lomboked" ?
+- provide insight on QRs affected by the annotations     
 
 <a name="RNs"></a>
 ## Release Notes
@@ -128,7 +128,7 @@ none
 * Initial publication
 
 ## Version 1.1.0 Release Notes
-* Enhanced report, with ratio of objects decoracted versus total, and formatting to ease the reader of the report     
+* Enhanced report, with ratio of objects decorated versus total, and formatting to ease the reader of the report     
 
 
 
