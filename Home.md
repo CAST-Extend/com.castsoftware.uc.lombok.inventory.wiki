@@ -128,7 +128,8 @@ none
 * Initial publication
 
 ## Version 1.1.0 Release Notes
-* Enhanced report, with ratio of objects decorated versus total, and formatting to ease the reader of the report     
+* Enhanced report, with ratio of objects decorated versus total  
+and formatting to ease the reader of the report  
 
 ## Version 1.1.1 Release Notes
 * Cleaning and testing.    
