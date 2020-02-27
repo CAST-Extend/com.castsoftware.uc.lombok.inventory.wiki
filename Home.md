@@ -21,14 +21,14 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a report on Lombok annotations usage inside the application.    
-This is usefull to decide to delombok or not, bit it requires a first analysis to compute the report.     
+This extension provides a report on **Lombok annotations usage** inside the application.    
+This is usefull to decide to delombok or not, but it requires a first analysis to compute the report.     
 
 
 <a name="situation"></a>
 # In what situation should you install this extension?    
 * When your JEE application uses Project Lombok' annotations, and you want to understand the consequences in results.     
-This extension does not insert-update-delete in the KB, it performs a report once installed on a triplet.       
+This extension does not insert-update-delete in the KB, it generates a report at the end of analysis (end application extension point).       
 
 How can one notice such a configuration is required ?     
 * When the Java application's survey lists `Project Lombok` in libraries used.    
@@ -54,12 +54,12 @@ no configuration required
 <a name="Operation"></a>
 # Operation instructions
 
-Manage the extension (ServMan) or INCLUDE the extension (AIP Console)        
+**Manage** the extension (ServMan) or **INCLUDE** the extension (AIP Console)        
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-This extension is for application using Lombok and not delomboked.   
+This extension is for applications using Lombok and not delomboked.   
 
 <a name="Analysis"></a>
 ## Analysis processing
@@ -118,8 +118,8 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- provide Excel report instead of text report  
-- provide insight on QRs affected by the annotations     
+- generate and publish Excel report, instead of current text report (inside the log)
+- provide insights on QRs affected by the annotations     
 
 <a name="RNs"></a>
 ## Release Notes
@@ -129,7 +129,7 @@ none
 
 ## Version 1.1.0 Release Notes
 * Enhanced report, with ratio of objects decorated versus total  
-and formatting to ease the reader of the report  
+and formatting to ease the reading of the report  
 
 ## Version 1.1.1 Release Notes
 * Cleaning and testing.    
