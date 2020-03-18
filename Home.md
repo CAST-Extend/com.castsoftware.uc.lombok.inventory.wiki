@@ -135,5 +135,9 @@ and formatting to ease the reading of the report
 * Cleaning and testing.    
 * Message in case of Zero annotation.    
 
+## Version 1.2.0 Release Notes
+* Upgrade SDK API to cast_upgrade_1_6_5   
+* Report : TBC   
+
 
 
