@@ -118,7 +118,7 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- generate and publish Excel report, instead of current text report (inside the log)
+- generate and publish Excel report, instead of current text report (inside the log) --> FIXED in v1.2.0   
 - provide insights on QRs affected by the annotations     
 
 <a name="RNs"></a>
@@ -137,7 +137,7 @@ and formatting to ease the reading of the report
 
 ## Version 1.2.0 Release Notes
 * Upgrade SDK API to cast_upgrade_1_6_5   
-* Report : TBC   
+* Report : added Excel Report, published to be visible in CMS / Console       
 
 
 
