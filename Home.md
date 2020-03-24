@@ -139,5 +139,7 @@ and formatting to ease the reading of the report
 * Upgrade SDK API to cast_upgrade_1_6_5   
 * Report : added Excel Report, published to be visible in CMS / Console       
 
+## Version 1.2.1 Release Notes
+* Fix minor issue in column width. If set_column() is applied to a single column the value of first_col and last_col should be the same      
 
 
