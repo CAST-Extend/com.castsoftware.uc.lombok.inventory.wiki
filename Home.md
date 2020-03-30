@@ -142,4 +142,8 @@ and formatting to ease the reading of the report
 ## Version 1.2.1 Release Notes
 * Fix minor issue in column width. If set_column() is applied to a single column the value of first_col and last_col should be the same      
 
+## Version 1.2.2 Release Notes
+* Fixed Report name (as it appear in CMS Report table) , from Excel filename to 'Lombok Inventory'    
+* Cleaned extension package thanks to NuGet exclusion of __pycache__ folders, carrying unwanted files (cached from local tests)    
+
 
