@@ -147,6 +147,7 @@ and formatting to ease the reading of the report
 * Cleaned extension package thanks to NuGet exclusion of __pycache__ folders, carrying unwanted files (cached from local tests)    
 
 ## Version 1.2.3 Release Notes
-* Tentative fix : 1.2.2 appear not working on some environment : no processing visible in log.     
+* Tentative fix : 1.2.2 appear not working on some environments : no processing visible in log...     
 * Removed __pycache__ folders cleaning.
+* result : issue in 1.2.2 FIXED : Excel report is generated (when at least 1 Lombok annotation is found and resolved).  
 
