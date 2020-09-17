@@ -94,11 +94,18 @@ LOMBOK-001 - Enter end_application
 LOMBOK-002 - End end_application    
 Done running plugin com.castsoftware.uc.lombok.inventory.      
 
+Sample Excel report   
+
+From Console   
+
+Console screen-shot TOBE   
+
+XLS screen-shot TOBE    
 
 <a name="expect"></a>
 # What results can you expect?
 
-A report listing the Lombok annotations usage.    
+A report (inside log + Excel report) listing the Lombok annotations usage.    
 This report can be used to understand the usage of Lombok annotations :      
  - which annotations ?
  - to which extent ? when only a small part of the application source code is affected, it is not worth the delombok.     
@@ -119,7 +126,7 @@ none
 # Limitations and potential enhancements
 
 - generate and publish Excel report, instead of current text report (inside the log) --> FIXED in v1.2.0   
-- provide insights on QRs affected by the annotations     
+- provide insights on QRs affected by the annotations (list the potential false+, or at least the number of violations, on a series of QRs) 
 
 <a name="RNs"></a>
 ## Release Notes
@@ -137,7 +144,7 @@ and formatting to ease the reading of the report
 
 ## Version 1.2.0 Release Notes
 * Upgrade SDK API to cast_upgrade_1_6_5   
-* Report : added Excel Report, published to be visible in CMS / Console       
+* Report : added Excel Report, published to be visible in CMS / Console execution reports         
 
 ## Version 1.2.1 Release Notes
 * Fix minor issue in column width. If set_column() is applied to a single column the value of first_col and last_col should be the same      
