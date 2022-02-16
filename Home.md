@@ -158,3 +158,5 @@ and formatting to ease the reading of the report
 * Removed __pycache__ folders cleaning.
 * result : issue in 1.2.2 FIXED : Excel report is generated (when at least 1 Lombok annotation is found and resolved).  
 
+## Version 1.2.4 Release Notes
+* Upgrade of API level to 1.6.13 (from 1.6.5 previously)   
